@@ -1,0 +1,37 @@
+
+:root {
+  --primary: rgb(182, 198, 78);
+--primary-content: rgb(14, 16, 5);
+--primary-dark: rgb(155, 170, 55);
+--primary-light: rgb(198, 210, 117);
+
+--secondary: rgb(198, 78, 122);
+--secondary-content: rgb(255, 255, 255);
+--secondary-dark: rgb(170, 55, 97);
+--secondary-light: rgb(210, 117, 151);
+
+--background: rgb(243, 244, 235);
+--foreground: rgb(252, 252, 250);
+--border: rgb(230, 232, 214);
+
+--copy: rgb(46, 49, 28);
+--copy-light: rgb(123, 130, 74);
+--copy-lighter: rgb(163, 172, 109);
+
+--success: rgb(78, 198, 78);
+--warning: rgb(198, 198, 78);
+--error: rgb(198, 78, 78);
+--success-content: rgb(5, 16, 5);
+--warning-content: rgb(16, 16, 5);
+--error-content: rgb(255, 255, 255);
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  margin: auto;
+  max-width: 38rem;
+  padding: 2rem;
+  background-color: var(--background);
+}
